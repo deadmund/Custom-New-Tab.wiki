@@ -4,7 +4,7 @@
 CNT was first created in August of 2011, and now has approximately 15,000 daily users on average and nearly 200,000 total downloads. If you haven't already installed it, you should try it too! Please [donate](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tabs/?src=ss#) to CNT or leave a [review](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tabs/reviews/add) on the [CNT listing page](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tabs/).
 
 # Known Bugs
-
+If you are experiencing a bug, or have a request for a new feature, please [create a new issue](http://github.com/deadmund/Custom-New-Tab/issues/new). As a potential workaround for any bugs, you can also try to use [an older version of cnt](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tabs/versions/) or a [very old version of cnt](https://addons.mozilla.org/en-US/firefox/addon/custom-new-tab/versions/).
 
 
 #Deprecated Versions
